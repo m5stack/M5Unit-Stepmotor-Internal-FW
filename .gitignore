@@ -59,3 +59,6 @@ bin/
 obj/
 
 *.code-workspace
+
+# Local firmware packaging script
+/code/pack_firmware.py
