@@ -11,8 +11,8 @@ The onboard STM32G031G8U6 handles stepping, position PID control, homing and opt
 ## Related Links
 
 - [Unit Stepmotor & Datasheet](https://docs.m5stack.com/en/products/sku/U241)
-- [I²C Control Protocol (Chinese)](protocol/UNIT_STEPMOTOR_I2C_CONTROL_PROTOCOL.md)
-- [I²C Control Protocol (English)](protocol/UNIT_STEPMOTOR_I2C_CONTROL_PROTOCOL_EN.md)
+- [I²C Control Protocol (Chinese, PDF)](protocol/UNIT_STEPMOTOR_I2C_CONTROL_PROTOCOL.pdf)
+- [I²C Control Protocol (English, PDF)](protocol/UNIT_STEPMOTOR_I2C_CONTROL_PROTOCOL_EN.pdf)
 
 ## Repository Structure
 
@@ -23,7 +23,7 @@ The onboard STM32G031G8U6 handles stepping, position PID control, homing and opt
 │   └── IAP                   # STM32CubeIDE bootloader project
 ├── firmware
 │   └── 2026-12-25-0x01       # Combined images and C headers
-├── protocol                  # Chinese and English I²C control protocol
+├── protocol                  # Chinese and English I²C control protocol (PDF)
 ├── .clang-format
 ├── .github
 └── LICENSE
@@ -41,7 +41,7 @@ The onboard STM32G031G8U6 handles stepping, position PID control, homing and opt
 - MCU: STM32G031G8U6 (Cortex-M0+, 64 KiB flash, 8 KiB RAM).
 - Host interface: 100 or 400 kHz I²C. The application defaults to 7-bit address `0x60` and accepts addresses from `0x08` to `0x77`. The bootloader uses `0x54`.
 - To identify the installed firmware without moving the motor, read one byte from `0xFE` at the application address. Read `0xFC` separately for the bootloader version. Both return `0x01` in this release.
-- Position registers use 0.01° units, but each encoder count represents about 1.8°. Use host-side timeouts for positioning and homing. See the [control protocol](protocol/UNIT_STEPMOTOR_I2C_CONTROL_PROTOCOL_EN.md) for target selection and stop commands.
+- Position registers use 0.01° units, but each encoder count represents about 1.8°. Use host-side timeouts for positioning and homing. See the [control protocol](protocol/UNIT_STEPMOTOR_I2C_CONTROL_PROTOCOL_EN.pdf) for target selection and stop commands.
 
 ## Build
 

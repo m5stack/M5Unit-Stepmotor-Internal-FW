@@ -23,4 +23,4 @@ If you regenerate the project in STM32CubeMX, keep the linker origin and the vec
 
 The application defaults to 7-bit I²C address `0x60`. Register `0xFE` reports the application version, `0xFC` reports the bootloader version and `0xFF` reports the current application address.
 
-I²C control protocol: [English](../../protocol/UNIT_STEPMOTOR_I2C_CONTROL_PROTOCOL_EN.md) · [中文](../../protocol/UNIT_STEPMOTOR_I2C_CONTROL_PROTOCOL.md).
+I²C control protocol (PDF): [English](../../protocol/UNIT_STEPMOTOR_I2C_CONTROL_PROTOCOL_EN.pdf) · [中文](../../protocol/UNIT_STEPMOTOR_I2C_CONTROL_PROTOCOL.pdf).
